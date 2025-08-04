@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "493905575925",
+    "project_id": "daily-planet-news-2b373",
+    "storage_bucket": "daily-planet-news-2b373.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:493905575925:android:016f06aa61afb27b732abc",
+        "android_client_info": {
+          "package_name": "com.iman.dailyplanetnews"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2DXqE_5t5Zbicn0LwJn8elWs6COs76oM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
